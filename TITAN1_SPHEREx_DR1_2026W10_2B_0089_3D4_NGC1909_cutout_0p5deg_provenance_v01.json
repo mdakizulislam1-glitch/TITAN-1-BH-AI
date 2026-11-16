@@ -1,0 +1,62 @@
+{
+  "mission": "TITAN-1 Mission 04.2",
+  "target": "NGC 1909 / IC 2118 / Witch Head Nebula",
+  "target_ra_deg": 75.5,
+  "target_dec_deg": -7.9,
+  "epoch": 2,
+  "spherex_obs_id": "2026W10_2B_0089_3",
+  "spherex_detector": 4,
+  "t_min_mjd": 61104.967,
+  "delta_days_vs_epoch1": 191.47,
+  "wavelength_um_at_target_approx": 2.931,
+  "cutout_size_deg": 0.5,
+  "cutout_file": "TITAN1_SPHEREx_DR1_2026W10_2B_0089_3D4_NGC1909_cutout_0p5deg_v01.fits",
+  "cutout_file_size_bytes": 5310720,
+  "cutout_shape": [
+    292,
+    292
+  ],
+  "target_pixel_x": 145.69278353529594,
+  "target_pixel_y": 145.92805365806922,
+  "target_pixel_int": [
+    146,
+    146
+  ],
+  "image_at_target_MJy_sr": 0.09503858536481857,
+  "zodi_at_target_MJy_sr": 0.0881766751408577,
+  "residual_at_target_MJy_sr": 0.0068619102239608765,
+  "flags_at_target": 270532608,
+  "flags_at_target_decode": "270532608 = HALO (268435456) + SOURCE (2097152), REJECTED for direct pixel comparison",
+  "variance_at_target": 0.00010921673674602062,
+  "clean_frac_flags_eq_0": 0.36952289360105084,
+  "clean_count": 31507,
+  "image_clean_median_MJy_sr": 0.11279676854610443,
+  "zodi_clean_median_MJy_sr": 0.08880150318145752,
+  "residual_clean_median_MJy_sr": 0.02397298812866211,
+  "residual_clean_p5": 0.004221434239298105,
+  "residual_clean_p95": 0.04434768855571747,
+  "median_sigma_from_variance_clean": 0.011239578016102314,
+  "grid_3x3_clean_median_residual": [
+    [
+      0.02068505436182022,
+      0.024485908448696136,
+      0.023489825427532196
+    ],
+    [
+      0.022417526692152023,
+      0.022266723215579987,
+      0.023282688111066818
+    ],
+    [
+      0.02784791588783264,
+      0.02577143907546997,
+      0.025946781039237976
+    ]
+  ],
+  "center_box_median_residual": 0.022413186728954315,
+  "outer_median_residual": 0.024182096123695374,
+  "diff_center_minus_outer": -0.0017689093947410583,
+  "temporal_comparison_vs_epoch1": "Residual clean median Epoch1 0.02365 vs Epoch2 0.02397, diff +0.00032, stable. No central excess in either epoch.",
+  "interpretation": "Diffuse Witch Head nebula at 2.93 um NOT ESTABLISHED in Epoch 2 either. Residual uniform offset stable over 191 days. Target pixel in Epoch 2 flagged, do not use for direct comparison.",
+  "status": "VERIFIED_CUTOUT_AND_RESIDUAL_TESTED_EPOCH2"
+}

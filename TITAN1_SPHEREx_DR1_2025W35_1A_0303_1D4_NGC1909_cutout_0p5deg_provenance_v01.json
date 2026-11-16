@@ -1,0 +1,61 @@
+{
+  "mission": "TITAN-1 Mission 04.2",
+  "target": "NGC 1909 / IC 2118 / Witch Head Nebula",
+  "target_ra_deg": 75.5,
+  "target_dec_deg": -7.9,
+  "spherex_obs_id": "2025W35_1A_0303_1",
+  "spherex_detector": 4,
+  "wavelength_um_at_target_approx": 2.931,
+  "bandwidth_um_approx": 0.08485509,
+  "cutout_center_deg": [
+    75.5,
+    -7.9
+  ],
+  "cutout_size_deg": 0.5,
+  "cutout_file": "TITAN1_SPHEREx_DR1_2025W35_1A_0303_1D4_NGC1909_cutout_0p5deg_v01.fits",
+  "cutout_file_size_bytes": 5310720,
+  "cutout_shape": [
+    292,
+    292
+  ],
+  "target_pixel_x": 145.31285628555347,
+  "target_pixel_y": 145.49075357854045,
+  "image_at_target_MJy_sr": 0.13361391425132751,
+  "zodi_at_target_MJy_sr": 0.11572647094726562,
+  "residual_at_target_MJy_sr": 0.01788744330406189,
+  "flags_at_target": 0,
+  "variance_at_target": 0.0001407850068062544,
+  "clean_frac_flags_eq_0": 0.4142662788515669,
+  "clean_count": 35322,
+  "flagged_frac_flags_ne_0": 0.5857337211484331,
+  "most_common_flags_2097152_SOURCE_frac": 0.4871809908050291,
+  "bit21_SOURCE_frac": 0.5308219178082192,
+  "image_clean_median_MJy_sr": 0.13945865631103516,
+  "zodi_clean_median_MJy_sr": 0.11573618650436401,
+  "residual_clean_median_MJy_sr": 0.023651838302612305,
+  "residual_clean_p5": 0.0016726512694731355,
+  "residual_clean_p95": 0.04566365107893944,
+  "median_sigma_from_variance_clean": 0.012411870993673801,
+  "grid_3x3_clean_median_residual": [
+    [
+      0.024573616683483124,
+      0.024957560002803802,
+      0.027118094265460968
+    ],
+    [
+      0.02257736399769783,
+      0.02305661141872406,
+      0.023309670388698578
+    ],
+    [
+      0.02214646339416504,
+      0.023456327617168427,
+      0.021497532725334167
+    ]
+  ],
+  "center_box_median_residual": 0.022870898246765137,
+  "outer_median_residual": 0.023734554648399353,
+  "diff_center_minus_outer": -0.0008636564016342163,
+  "interpretation": "Residual positive offset VERIFIED, uniform across field. Diffuse Witch Head nebula at 2.93 um NOT ESTABLISHED. No central excess. Do not claim \u3010entity-NASA\u00a6canonical_name=NASA\u3011-level validation.",
+  "status": "VERIFIED_CUTOUT_AND_RESIDUAL_TESTED"
+}
