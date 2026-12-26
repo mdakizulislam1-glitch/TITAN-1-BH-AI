@@ -638,3 +638,16 @@ Demo: https://huggingface.co/spaces/mdakizulislam1/TITAN-1-Scientific-Image-Rest
 **TITAN-1 — Scientific Image Restoration Engine**  
 **Independent Research & Software Project**  
 **Md. Akizul Islam**
+
+
+## QA Checklist
+
+Before submitting a change, check the following:
+
+- [ ] The README renders correctly and every heading is in order.
+- [ ] Links open the pages they name, and no link points to a private file.
+- [ ] Examples use synthetic data only. No private code, FITS files, tokens or API keys are included.
+- [ ] Metric names are spelled consistently, including PSNR and SSIM.
+- [ ] Numbers in the text match the tables or outputs they describe.
+- [ ] Spelling and grammar have been checked, and sentences are short and clear.
+- [ ] The change is documentation only, unless the issue asks for code.
