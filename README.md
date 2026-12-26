@@ -638,3 +638,20 @@ Demo: https://huggingface.co/spaces/mdakizulislam1/TITAN-1-Scientific-Image-Rest
 **TITAN-1 — Scientific Image Restoration Engine**  
 **Independent Research & Software Project**  
 **Md. Akizul Islam**
+
+
+## Synthetic Test
+
+This small example uses only synthetic data. It creates a random image, blurs it, and measures how close the blurry image is to the original with PSNR and SSIM. Higher values mean the two images are closer. It needs NumPy, SciPy and scikit-image.
+
+```python
+import numpy as np
+from scipy.ndimage import gaussian_filter
+from skimage.metrics import peak_signal_noise_ratio, structural_similarity
+
+rng = np.random.default_rng(0)
+clean = rng.random((128, 128))
+blurry = gaussian_filter(clean, sigma=2)
+print("PSNR:", peak_signal_noise_ratio(clean, blurry, data_range=1.0))
+print("SSIM:", structural_similarity(clean, blurry, data_range=1.0))
+```
