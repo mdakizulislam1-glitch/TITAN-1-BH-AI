@@ -1,4 +1,4 @@
-TITAN-1 — Scientific Image Restoration Engine
+# TITAN-1: Scientific Image Restoration Engine
 
 🚀 Live Demo: 
 
